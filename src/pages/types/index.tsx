@@ -21,7 +21,7 @@ export interface Post {
     likes: number,
     userlikes: [],
     userId: string | null
-    data: Date
+    date: Date
 }
 
 export interface PhotoMeta {
